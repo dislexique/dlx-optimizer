@@ -18,7 +18,7 @@ Tout tient dans **un seul fichier `.bat`** : pas d'install chelou, tu le lances 
 
 <div align="center">
 
-<img src="apercu-galaxy.png" width="100%" alt="dlx Optimizer — thème Galaxy">
+<img src="thème-galaxy.png" width="100%" alt="dlx Optimizer — thème Galaxy">
 
 <sub> thème <b>Galaxy</b></sub>
 
