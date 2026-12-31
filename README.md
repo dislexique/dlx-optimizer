@@ -52,7 +52,7 @@ Tout tient dans **un seul fichier `.bat`** : pas d'install chelou, tu le lances 
 
 ## Comment l'utiliser
 
-1. Télécharge **`SK_OPTIMIZER.bat`** (bouton vert **Code → Download ZIP**, ou clique sur le
+1. Télécharge **`DLX_OPTIMIZER.bat`** (bouton vert **Code → Download ZIP**, ou clique sur le
    fichier puis sur le bouton de téléchargement).
 2. Double-clique dessus.
 3. Si Windows te met un écran bleu **« Windows a protégé votre ordinateur »** → clique sur
