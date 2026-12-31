@@ -25,8 +25,6 @@ Tout tient dans **un seul fichier `.bat`** : pas d'install chelou, tu le lances 
 
 </div>
 
-> Et y'a **10 thèmes** en tout, chacun avec son fond animé. Change avec la touche **[T]**.
-
 ## Ce que ça fait
 
 - **Analyse PC** — cherche les virus, trojans, RAT, trucs louches au démarrage, services
